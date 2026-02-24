@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Exercise 4 - Confirmation Result</title>
+</head>
+<body>
+    <h1>Are you a student?</h1>
+    
+    <p id="result-text">Waiting for your answer...</p>
+
+    <script>
+        // 1. Show a popup box with 'OK' and 'Cancel'
+        // 'OK' returns true, 'Cancel' returns false
+        var answer = confirm("Are you a student?");
+
+        // 2. Find the HTML element by its ID
+        var displayElement = document.getElementById("result-text");
+
+        // 3. Update the text on the page (the DOM manipulation)
+        if (answer === true) {
+            displayElement.innerHTML = "You answered: <strong>Yes, I am a student!</strong>";
+            displayElement.style.color = "green";
+        } else {
+            displayElement.innerHTML = "You answered: <strong>No, I am not a student.</strong>";
+            displayElement.style.color = "red";
+        }
+    </script>
+</body>
+</html>

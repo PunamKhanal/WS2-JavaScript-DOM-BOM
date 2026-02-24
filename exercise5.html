@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Exercise 5 - Random Image</title>
+</head>
+<body>
+    <h1>Refresh the page for a new image!</h1>
+
+    <img id="my-random-image" src="" alt="Random Image" style="width: 500px; height: auto;">
+
+    <script>
+        // 1. Create a list (Array) of image URLs
+        // I am using some placeholder images for this example, i think these photos cannot create any problems!
+        var images = [
+            "https://picsum.photos/id/10/500/300",
+            "https://picsum.photos/id/20/500/300",
+            "https://picsum.photos/id/30/500/300",
+            "https://picsum.photos/id/40/500/300"
+        ];
+
+        // 2. Generate a random index number based on the list length
+        // Math.random() gives a decimal between 0 and 1
+        // Math.floor() rounds it down to a whole number (0, 1, 2, or 3)
+        var randomIndex = Math.floor(Math.random() * images.length);
+
+        // 3. Find the <img> tag and change its 'src' attribute
+        var imageTag = document.getElementById("my-random-image");
+        imageTag.src = images[randomIndex];
+    </script>
+</body>
+</html>

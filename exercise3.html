@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Exercise 3 - Redirect</title>
+</head>
+<body>
+    <h1>Checking your browser...</h1>
+
+    <script>
+        // 1. Check if the browser "User Agent" contains the word "Mozilla"
+        // Most modern browsers (Chrome, Firefox, Safari) include "Mozilla"
+        if (navigator.userAgent.includes("Mozilla")) {
+            
+            alert("Browser verified. Redirecting you to the BBC...");
+            
+            // 2. Change the URL of the current page
+            window.location.href = "https://www.bbc.co.uk";
+        }
+    </script>
+</body>
+</html>
